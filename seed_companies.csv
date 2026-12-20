@@ -1,0 +1,79 @@
+name,city,sector,domain
+Zoho,Chennai,SaaS,zoho.com
+Freshworks,Chennai,SaaS,freshworks.com
+Chargebee,Chennai,SaaS,chargebee.com
+Kissflow,Chennai,SaaS,kissflow.com
+Ramco Systems,Chennai,Software,ramco.com
+Ashok Leyland,Chennai,Automotive,ashokleyland.com
+TVS Motor,Chennai,Automotive,tvsmotor.com
+Royal Enfield,Chennai,Automotive,royalenfield.com
+Hyundai Motor India,Chennai,Automotive,hyundai.co.in
+Murugappa Group,Chennai,Conglomerate,murugappa.com
+Sundaram Finance,Chennai,Finance,sundaramfinance.in
+Apollo Hospitals,Chennai,Healthcare,apollohospitals.com
+Cognizant,Chennai,IT Services,cognizant.com
+Tata Consultancy Services,Chennai,IT Services,tcs.com
+Capgemini,Chennai,IT Services,capgemini.com
+Infosys,Bengaluru,IT Services,infosys.com
+Wipro,Bengaluru,IT Services,wipro.com
+Flipkart,Bengaluru,E-commerce,flipkart.com
+Swiggy,Bengaluru,Consumer Internet,swiggy.com
+Ather Energy,Bengaluru,EV,atherenergy.com
+Ola Electric,Bengaluru,EV,olaelectric.com
+Razorpay,Bengaluru,Fintech,razorpay.com
+Zerodha,Bengaluru,Fintech,zerodha.com
+PhonePe,Bengaluru,Fintech,phonepe.com
+Meesho,Bengaluru,E-commerce,meesho.io
+Bosch India,Bengaluru,Engineering,bosch.in
+Honeywell,Bengaluru,Industrial,honeywell.com
+Schneider Electric,Bengaluru,Energy / Electricals,se.com
+Cisco,Bengaluru,Technology,cisco.com
+Dr. Reddy's,Hyderabad,Pharma,drreddys.com
+Aurobindo Pharma,Hyderabad,Pharma,aurobindo.com
+Biological E,Hyderabad,Pharma,biologicale.com
+Divi's Laboratories,Hyderabad,Pharma,divislabs.com
+Greenko,Hyderabad,Renewable Energy,greenko.com
+Darwinbox,Hyderabad,SaaS,darwinbox.com
+Microsoft India,Hyderabad,Technology,microsoft.com
+Google India,Hyderabad,Technology,google.com
+Salesforce,Hyderabad,SaaS,salesforce.com
+Deloitte,Hyderabad,Consulting,deloitte.com
+Novartis,Hyderabad,Pharma,novartis.com
+UST,Kochi,IT Services,ust.com
+IBS Software,Kochi,Travel Tech,ibsplc.com
+Federal Bank,Kochi,Banking,federalbank.co.in
+Muthoot Finance,Kochi,Finance,muthootfinance.com
+Geojit,Kochi,Finance,geojit.com
+Cochin Shipyard,Kochi,Manufacturing,cochinshipyard.in
+Cochin International Airport,Kochi,Aviation,cial.aero
+Aster DM Healthcare,Kochi,Healthcare,asterdmhealthcare.com
+Reliance Industries,Mumbai,Conglomerate,ril.com
+Tata Power,Mumbai,Energy,tatapower.com
+Godrej,Mumbai,Conglomerate,godrej.com
+Mahindra,Mumbai,Automotive,mahindra.com
+HDFC Bank,Mumbai,Banking,hdfcbank.com
+Larsen & Toubro,Mumbai,Engineering,larsentoubro.com
+Sterling and Wilson,Mumbai,Solar EPC,sterlingwilson.com
+Waaree Energies,Mumbai,Solar Manufacturing,waaree.com
+Nykaa,Mumbai,E-commerce,nykaa.com
+Tata Motors,Pune,Automotive,tatamotors.com
+Bajaj Auto,Pune,Automotive,bajajauto.com
+Persistent Systems,Pune,IT Services,persistent.com
+Cummins India,Pune,Engineering,cummins.com
+Kirloskar,Pune,Engineering,kirloskar.com
+Suzlon,Pune,Wind Energy,suzlon.com
+Eaton,Pune,Electrical,eaton.com
+Maruti Suzuki,Delhi NCR,Automotive,marutisuzuki.com
+HCLTech,Delhi NCR,IT Services,hcltech.com
+Paytm,Delhi NCR,Fintech,paytm.com
+Zomato,Delhi NCR,Consumer Internet,zomato.com
+Genpact,Delhi NCR,BPO / Analytics,genpact.com
+Havells,Delhi NCR,Electricals,havells.com
+Policybazaar,Delhi NCR,Insurtech,policybazaar.com
+ReNew,Delhi NCR,Renewable Energy,renew.com
+Hero Future Energies,Delhi NCR,Renewable Energy,herofutureenergies.com
+Pricol,Coimbatore,Automotive,pricol.com
+Elgi Equipments,Coimbatore,Engineering,elgi.com
+LMW,Coimbatore,Textile Machinery,lmwglobal.com
+CRI Pumps,Coimbatore,Engineering,cripumps.com
+KGISL,Coimbatore,IT Services,kgisl.com
